@@ -1,0 +1,13 @@
+# Ignore data folders
+data/raw/
+data/processed/
+*.dcm
+
+# Python cache and environments
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# Jupyter notebooks
+.ipynb_checkpoints/
